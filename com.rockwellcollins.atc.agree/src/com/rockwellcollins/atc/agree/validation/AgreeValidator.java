@@ -261,7 +261,6 @@ public class AgreeValidator extends AbstractAgreeValidator {
 		} else {
 			error(conn, "Connection statements are allowed only in component implementations.");
 		}
-		warning(conn, "Connection statements are deprecated and will be removed in a future version of AGREE.");
 	}
 
 	@Check(CheckType.FAST)
